@@ -4,7 +4,7 @@ title: "Research Portal"
 description: "Research portal of Anand Kumar Ashodhiya: Haryanvi Ragni, Pingal Shastra, folk literature, oral traditions, translation studies and digital preservation."
 permalink: /research/
 image: /og-image.jpg
-last_modified_at: 2026-10-08
+last_modified_at: 2026-11-29
 ---
 
 {% include profile-header.html %}
@@ -23,6 +23,7 @@ This portal brings together his work on Haryanvi Ragni tradition, Pingal Shastra
 - [Research mission]({{ '/research/research-mission.html' | relative_url }}): the Triad Mission of preservation, scholarship and dissemination
 - [Scholarly metadata]({{ '/research/scholarly-metadata.html' | relative_url }}): name variants, keywords and ISBN registry
 - [Research articles]({{ '/articles/' | relative_url }}): the published studies
+- [Heer–Ranjha: reading guide to Ragnis 1–28]({{ '/research/heer-ranjha-synthesis.html' | relative_url }}): an AI-assisted synthesis of the four published Heer–Ranjha articles (not a journal article)
 
 ## Primary research areas
 
