@@ -24,6 +24,7 @@ This portal brings together his work on Haryanvi Ragni tradition, Pingal Shastra
 - [Scholarly metadata]({{ '/research/scholarly-metadata.html' | relative_url }}): name variants, keywords and ISBN registry
 - [Research articles]({{ '/articles/' | relative_url }}): the published studies
 - [Heer–Ranjha: reading guide to Ragnis 1–28]({{ '/research/heer-ranjha-synthesis.html' | relative_url }}): an AI-assisted synthesis of the four published Heer–Ranjha articles (not a journal article)
+- [Women's voice and recognition: Heer, Raskapur, Sundarade and Ichhrade]({{ '/research/women-voice-comparative-note.html' | relative_url }}): an AI-assisted comparative reading note on ten published articles (not a journal article)
 
 ## Primary research areas
 
