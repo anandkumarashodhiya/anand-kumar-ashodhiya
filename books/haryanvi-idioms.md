@@ -144,6 +144,10 @@ editions:
 - प्रतियोगी परीक्षाओं, विश्वविद्यालयों एवं भाषा-अध्ययन संस्थानों के लिए।
 - हरियाणा की भाषाई एवं सांस्कृतिक विरासत में रुचि रखने वाले प्रत्येक पाठक के लिए।
 
+## नमूना प्रविष्टियाँ
+
+पुस्तक की शैली देखने के लिए [मुहावरे और लोकोक्तियों की नमूना प्रविष्टियाँ]({{ '/haryanvi-idioms-sample.html' | relative_url }}) पढ़ें।
+
 ## उद्धरण कैसे दें
 
 Ashodhiya, Anand Kumar. (2026). *Haryanvi Idioms & Phrases: A Bilingual Descriptive Lexicon of Haryanvi Idioms and Expressions*. Self-published.
