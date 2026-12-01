@@ -161,6 +161,10 @@ editions:
 - प्रतियोगी परीक्षाओं, विश्वविद्यालयों एवं भाषा-अध्ययन संस्थानों के लिए।
 - हरियाणा की भाषाई एवं सांस्कृतिक विरासत में रुचि रखने वाले प्रत्येक पाठक के लिए।
 
+## नमूना प्रविष्टियाँ
+
+शब्दकोश की शैली देखने के लिए [नमूना प्रविष्टियाँ]({{ '/haryanvi-dictionary-sample.html' | relative_url }}) पढ़ें।
+
 ## उद्धरण कैसे दें
 
 Ashodhiya, Anand Kumar. (2026). *Haryanvi Dictionary (Haryanvi–Hindi–English)*. Self-published.
